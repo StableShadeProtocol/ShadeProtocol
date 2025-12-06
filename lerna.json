@@ -1,0 +1,7 @@
+{
+  "packages": ["contracts-core", "contracts-periphery", "frontend", "shade-js"],
+  "npmClient": "yarn",
+  "version": "independent",
+  "useWorkspaces": true,
+  "stream": true
+}

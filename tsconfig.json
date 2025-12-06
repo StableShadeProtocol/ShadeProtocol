@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "contracts-core" },
+    { "path": "contracts-periphery" },
+    { "path": "frontend" },
+    { "path": "shade-js" }
+  ],
+  "exclude": ["node_modules"]
+}
